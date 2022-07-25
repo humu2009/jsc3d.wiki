@@ -7,7 +7,7 @@ _JSC3D_ does not target at a serious all-purpose 3d engine. It is especially for
  * CAD-Style Orthographic View
  * Z-Buffering
  * Fixed Directional Lighting (aka Headlight)
- * Render as Points / Wireframe / Flat Shading / Smooth Shading with Crease Angle
+ * Render as Points / Wireframe / Flat Shading / Smooth Shading with Sharp Edges Preserved
  * Texturing with Mip-mapping
  * Environment Mapping
  * Multi-level Graphic Qualities (0.5x0.5 / 1x1 / 2x2 FSAA)
