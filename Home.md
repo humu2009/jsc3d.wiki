@@ -17,11 +17,26 @@ _JSC3D_ does not target at a serious all-purpose 3d engine. It is especially for
  * Optional loader for Autodesk 3DS files and OpenCTM files
  * Multi-touch based control on mobile devices
 
-## Live Demos
-||[http://jsc3d.googlecode.com/svn/trunk/jsc3d/demos/avatar.html http://jsc3d.googlecode.com/svn/screenshots/avatar.png]||[http://jsc3d.googlecode.com/svn/trunk/jsc3d/demos/bmw.html http://jsc3d.googlecode.com/svn/screenshots/bmw.png]||[http://jsc3d.googlecode.com/svn/trunk/jsc3d/demos/statue.html http://jsc3d.googlecode.com/svn/screenshots/statue.png]||[http://jsc3d.googlecode.com/svn/trunk/jsc3d/demos/house.html http://jsc3d.googlecode.com/svn/screenshots/house.png]||
-||[http://jsc3d.googlecode.com/svn/trunk/jsc3d/demos/sandiego.html http://jsc3d.googlecode.com/svn/screenshots/city.png]||[http://jsc3d.googlecode.com/svn/trunk/jsc3d/demos/test.html http://jsc3d.googlecode.com/svn/screenshots/dragon.png]||[http://jsc3d.googlecode.com/svn/trunk/jsc3d/demos/earth.html http://jsc3d.googlecode.com/svn/screenshots/earth.png]||[http://jsc3d.googlecode.com/svn/trunk/jsc3d/demos/md2viewer.html http://jsc3d.googlecode.com/svn/screenshots/md2.png]||
-||[http://jsc3d.googlecode.com/svn/trunk/jsc3d/demos/map3d.html http://jsc3d.googlecode.com/svn/screenshots/map.png]||[http://jsc3d.googlecode.com/svn/trunk/jsc3d/demos/iphoneg4.html http://jsc3d.googlecode.com/svn/screenshots/iphone4.png]||[http://jsc3d.googlecode.com/svn/trunk/jsc3d/demos/temple.html http://jsc3d.googlecode.com/svn/screenshots/temple.png]||[http://jsc3d.googlecode.com/svn/trunk/jsc3d/demos/street.html http://jsc3d.googlecode.com/svn/screenshots/street2.png]||
-||[http://jsc3d.googlecode.com/svn/trunk/jsc3d/demos/submarina.html http://jsc3d.googlecode.com/svn/screenshots/submarine.png]||[http://jsc3d.googlecode.com/svn/trunk/jsc3d/demos/tricera.html http://jsc3d.googlecode.com/svn/screenshots/tricera.png]||[http://jsc3d.googlecode.com/svn/trunk/jsc3d/demos/characteranimation.html http://jsc3d.googlecode.com/svn/screenshots/characteranimation.png]||http://jsc3d.googlecode.com/svn/screenshots/wallcorner.png||
+## Demos
+![Avatar](https://raw.github.com/humu2009/jsc3d/wiki/screenshots/avatar.png)
+![BMW](https://raw.github.com/humu2009/jsc3d/wiki/screenshots/bmw.png)
+![Mom & Baby](https://raw.github.com/humu2009/jsc3d/wiki/screenshots/statue.png)
+![Fishing House](https://raw.github.com/humu2009/jsc3d/wiki/screenshots/house.png)
+
+![City](https://raw.github.com/humu2009/jsc3d/wiki/screenshots/city.png)
+![Dragon](https://raw.github.com/humu2009/jsc3d/wiki/screenshots/dragon.png)
+![Globe](https://raw.github.com/humu2009/jsc3d/wiki/screenshots/earth.png)
+![MD2 Animation](https://raw.github.com/humu2009/jsc3d/wiki/screenshots/md2.png)
+
+![Map](https://raw.github.com/humu2009/jsc3d/wiki/screenshots/map.png)
+![iPhone 4](https://raw.github.com/humu2009/jsc3d/wiki/screenshots/iphone4.png)
+![Greek Temple](https://raw.github.com/humu2009/jsc3d/wiki/screenshots/temple.png)
+![Street View](https://raw.github.com/humu2009/jsc3d/wiki/screenshots/street2.png)
+
+![Submarine](https://raw.github.com/humu2009/jsc3d/wiki/screenshots/submarine.png)
+![Tricera](https://raw.github.com/humu2009/jsc3d/wiki/screenshots/tricera.png)
+![Skeletal Animation](https://raw.github.com/humu2009/jsc3d/wiki/screenshots/characteranimation.png)
+![Japanese Architecture](https://raw.github.com/humu2009/jsc3d/wiki/screenshots/wallcorner.png)
 
 ## Support for IE <9
 IE9 already makes good support for canvas element, on which _JSC3D_ has been tested to run smoothly. <br>
