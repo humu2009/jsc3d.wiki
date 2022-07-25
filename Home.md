@@ -1,6 +1,7 @@
 ## Introduction
-Welcome to _JSC3D_. This project provides a 3d object viewer for presenting 3d models and small scenes on a web page. _JSC3D_ is coded entirely in Javascript and requires an HTML canvas to perform rendering and interactions. <br>
-_JSC3D_ does not target at a serious all-purpose 3d engine. It is made especially for online design sharing and product exhibition.  _JSC3D_ is built on pure Javascript software rendering using 2d canvas technology as well as an optional WebGL back-end that provides more efficient rendering. It is designed to be widely compatible with most major browsers that support HTML5 Canvas feature. _JSC3D_ has been tested on Opera, Chrome, Firefox, Safari, IE9 and more. A modified edition for Microsoft IE versions less than 9 is also available.
+Welcome to _JSC3D_. This project provides a 3d object viewer for presenting 3d models and small scenes on a web page. _JSC3D_ is coded entirely in Javascript and requires an HTML canvas to perform rendering and interactions.
+
+_JSC3D_ does not target at a serious all-purpose 3d engine. It is especially for online design sharing and product exhibition.  _JSC3D_ is built on pure **software rendering** using canvas technology as well as an optional **WebGL** back-end that provides efficient rendering. It is designed to be widely compatible with major browsers that support HTML5 **Canvas** feature. _JSC3D_ has been tested on Opera, Chrome, Firefox, Safari, IE9 and more. A modified edition for Microsoft IE versions less than 9 is also available.
 
 ## Features
  * CAD-Style Orthographic View
