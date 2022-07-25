@@ -12,7 +12,7 @@ _JSC3D_ does not target at a serious all-purpose 3d engine. It is especially for
  * Environment mapping
  * Multi-level graphic qualities (0.5x0.5 / 1x1 / 2x2 FSAA)
  * Entity picking
- * Dual render back-ends (WebGL / Software)
+ * Dual render back-ends (WebGL / software only)
  * Built-in loader for Wavefront obj files and STL files
  * Optional loader for Autodesk 3DS files and OpenCTM files
  * Multi-touch based control on mobile devices
