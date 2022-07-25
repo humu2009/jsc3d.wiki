@@ -39,5 +39,6 @@ _JSC3D_ does not target at a serious all-purpose 3d engine. It is especially for
 ![Japanese Architecture](https://raw.github.com/humu2009/jsc3d/wiki/screenshots/wallcorner.png)
 
 ## Support for IE <9
-IE9 already makes good support for canvas element, on which _JSC3D_ has been tested to run smoothly. <br>
+IE9 already makes good support for canvas element, on which _JSC3D_ has been tested to run smoothly.
+
 For other older IE versions (IE7 and IE8), _JSC3D_ provides a slightly modified version which utilize Adobe **Flash** plugin to simulate an HTML5 compatible canvas and renders on it. You can see some IE7 and IE8 compatible demos here. Please note that you should have installed and enabled Flash plugin on your browser to run these.
