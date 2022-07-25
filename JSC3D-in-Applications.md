@@ -30,7 +30,7 @@ __*OpenJSCAD-soprano*__ is an experimental branch of the _OpenJSCAD_ project, wh
 
 ## Delivery of 3D Content in E-Learning System
 
-The __*Learning and Teaching Centre (LTC)*__ and the __*Department of Ancient History of Macquarie University*__ create a project to develop a fully online course for students of Egyptology through the use of 3D scanned artefacts. The _LTC_ has a skilled team to capture high definition scans of ancient artefacts and prepare them for inclusion in their _iLearn_ system. _JSC3D_ as a key component is used to establish a web based interface that works across browsers and mobile devices for delivery of 3D content. These provide a highly authentic learning experience. A workflow has been refined along the development of this project, which is considered to be furtherly reused in more online course design.
+_Gloria all'Egitto!_ The __*Learning and Teaching Centre (LTC)*__ and the __*Department of Ancient History of Macquarie University*__ create a project to develop a fully online course for students of Egyptology through the use of 3D scanned artefacts. The _LTC_ has a skilled team to capture high definition scans of ancient artefacts and prepare them for inclusion in their _iLearn_ system. _JSC3D_ as a key component is used to establish a web based interface that works across browsers and mobile devices for delivery of 3D content. These provide a highly authentic learning experience. A workflow has been refined along the development of this project, which is considered to be furtherly reused in more online course design.
 
 ![Egyptian Artefacts](https://raw.github.com/humu2009/jsc3d/wiki/screenshots/screen-ltc-macquarie.jpg)
 
