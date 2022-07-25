@@ -4,18 +4,18 @@ Welcome to _JSC3D_. This project provides a 3d object viewer for presenting 3d m
 _JSC3D_ does not target at a serious all-purpose 3d engine. It is especially for online design sharing and product exhibition.  _JSC3D_ is built on pure **software rendering** using canvas technology as well as an optional **WebGL** back-end that provides efficient rendering. It is designed to be widely compatible with major browsers that support HTML5 **Canvas** feature. _JSC3D_ has been tested on Opera, Chrome, Firefox, Safari, IE9 and more. A modified edition for Microsoft IE versions less than 9 is also available.
 
 ## Features
- * CAD-Style Orthographic View
+ * CAD-style orthographic view (no perspective)
  * Z-Buffering
- * Fixed Directional Lighting (aka Headlight)
- * Render as Points / Wireframe / Flat Shading / Smooth Shading with Sharp Edges Preserved
- * Texturing with Mip-mapping
- * Environment Mapping
- * Multi-level Graphic Qualities (0.5x0.5 / 1x1 / 2x2 FSAA)
- * Picking
- * Dual Render Back-ends (WebGL /Software)
- * Built-in Loader for Wavefront obj File and STL File
- * Optional Loader for Autodesk 3DS File and OpenCTM File
- * Multi-touch Based Control on Mobile Devices
+ * Fixed directional lighting (aka headlight)
+ * Render as points / wireframe / flat shading / smooth shading with sharp edges preserved
+ * Texturing with mip-mapping
+ * Environment mapping
+ * Multi-level graphic qualities (0.5x0.5 / 1x1 / 2x2 FSAA)
+ * Entity picking
+ * Dual render back-ends (WebGL / Software)
+ * Built-in loader for Wavefront obj files and STL files
+ * Optional loader for Autodesk 3DS files and OpenCTM files
+ * Multi-touch based control on mobile devices
 
 ## Live Demos
 ||[http://jsc3d.googlecode.com/svn/trunk/jsc3d/demos/avatar.html http://jsc3d.googlecode.com/svn/screenshots/avatar.png]||[http://jsc3d.googlecode.com/svn/trunk/jsc3d/demos/bmw.html http://jsc3d.googlecode.com/svn/screenshots/bmw.png]||[http://jsc3d.googlecode.com/svn/trunk/jsc3d/demos/statue.html http://jsc3d.googlecode.com/svn/screenshots/statue.png]||[http://jsc3d.googlecode.com/svn/trunk/jsc3d/demos/house.html http://jsc3d.googlecode.com/svn/screenshots/house.png]||
